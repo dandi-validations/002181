@@ -38,7 +38,7 @@
     "dandiset_version": "draft",
     "version": "d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1",
     "params": "859c878",
-    "source_digest": "6f71ac0584f8a5e0bc0a993ffdca1e4e581cd63e0b71dcb13401293cee521c51",
+    "source_digest": "0df1cf851e2e6a8ceec278d5fe9bba231ffb0eee54377e164aeedd9f35cf6a03",
     "validator_versions": {
       "dandi": "0.82.0",
       "dandischema": "0.14.0",
@@ -53,14 +53,14 @@
     "sourcedata": {
       "path": "sourcedata",
       "manifest": "sourcedata/assets.jsonld",
-      "manifest_url": "https://dandiarchive.s3.amazonaws.com/dandisets/002181/draft/assets.jsonld?versionId=Z8johTv6DjFWOsUgE1C2X5hf5io7_uJD",
+      "manifest_url": "https://dandiarchive.s3.amazonaws.com/dandisets/002181/draft/assets.jsonld?versionId=HMWyoofg3FNi55ywhoREYEtuy64P7uNY",
       "dandiset_yaml": "sourcedata/002181/dandiset.yaml",
-      "dandiset_yaml_url": "https://dandiarchive.s3.amazonaws.com/dandisets/002181/draft/dandiset.yaml?versionId=N2J8ETKF4KhoymSnTgNDeLIFbc2DS0yh",
+      "dandiset_yaml_url": "https://dandiarchive.s3.amazonaws.com/dandisets/002181/draft/dandiset.yaml?versionId=peLnBurkayPIrMuoWLiyQFbZUhcmyB0k",
       "dataset": "sourcedata/002181"
     },
     "pipeline": "dandi+validate",
     "params_key": "default",
-    "assets": 3230,
+    "assets": 4040,
     "dandi_cli": {
       "commit": "bec91fa43fb3a58d8bb9fa8cb51e6e70199e754e",
       "code_url": "https://github.com/dandi/dandi-cli/tree/bec91fa43fb3a58d8bb9fa8cb51e6e70199e754e",
@@ -68,6 +68,6 @@
     },
     "codebase": "v0.18.4",
     "codebase_version": "v0.18.4+805f0c8738f220644acc83bce35266795c361815",
-    "created_at": "2026-12-30T14:37:18+00:00"
+    "created_at": "2027-01-01T15:15:58+00:00"
   }
 }
