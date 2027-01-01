@@ -1,0 +1,466 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2027-01-01 15:16:29,611 [    INFO] Validating 434 files
+2027-01-01 15:16:39,229 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2027-01-01 15:16:39,304 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2027-01-01 15:16:39,781 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2027-01-01 15:16:39,806 [    INFO] [1/434] sub-20220413/sub-20220413_ses-20220413B2_ephys.nwb: 1 issue
+2027-01-01 15:16:39,861 [    INFO] [2/434] sub-20220413/sub-20220413_ses-20220413C_ephys.nwb: 1 issue
+2027-01-01 15:16:39,962 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2027-01-01 15:16:40,445 [    INFO] [3/434] sub-20220413/sub-20220413_ses-20220413A1A2_ephys.nwb: 2 issues
+2027-01-01 15:16:40,469 [    INFO] [4/434] sub-20190815/sub-20190815_ses-20190815C_ephys.nwb: 1 issue
+2027-01-01 15:16:41,130 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2027-01-01 15:16:42,739 [    INFO] [5/434] sub-20200302/sub-20200302_ses-20200302B_ephys.nwb: 1 issue
+2027-01-01 15:16:44,208 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2027-01-01 15:16:48,627 [    INFO] [6/434] sub-20200302/sub-20200302_ses-20200302A_ephys.nwb: 1 issue
+2027-01-01 15:16:52,121 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2027-01-01 15:16:56,905 [    INFO] [7/434] sub-20190815/sub-20190815_ses-20190815B_ephys.nwb: 1 issue
+2027-01-01 15:17:03,471 [    INFO] [8/434] sub-20190815/sub-20190815_ses-20190815D1D2_ephys.nwb: 2 issues
+2027-01-01 15:17:18,856 [    INFO] [9/434] sub-20190815/sub-20190815_ses-20190815A1_ephys.nwb: 1 issue
+2027-01-01 15:17:19,282 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2027-01-01 15:17:56,890 [    INFO] [10/434] sub-20220413/sub-20220413_ses-20220413D1D2_ephys.nwb: 2 issues
+2027-01-01 15:17:58,864 [    INFO] [11/434] sub-20190805/sub-20190805_ses-20190805D_ephys.nwb: 1 issue
+2027-01-01 15:17:59,184 [    INFO] [12/434] sub-20220322/sub-20220322_ses-20220322A_ephys.nwb: 1 issue
+2027-01-01 15:17:59,238 [    INFO] [13/434] sub-20200819/sub-20200819_ses-20200819A_ephys.nwb: 1 issue
+2027-01-01 15:17:59,395 [    INFO] [14/434] sub-20210511/sub-20210511_ses-20210511B_ephys.nwb: 1 issue
+2027-01-01 15:18:00,602 [    INFO] [15/434] sub-20190805/sub-20190805_ses-20190805B1B2_ephys.nwb: 2 issues
+2027-01-01 15:18:00,700 [    INFO] [16/434] sub-20220524/sub-20220524_ses-20220524E_ephys.nwb: 1 issue
+2027-01-01 15:18:03,506 [    INFO] [17/434] sub-20210511/sub-20210511_ses-20210511A_ephys.nwb: 1 issue
+2027-01-01 15:18:46,399 [    INFO] [18/434] sub-20220524/sub-20220524_ses-20220524C_ephys.nwb: 1 issue
+2027-01-01 15:18:57,444 [    INFO] [19/434] sub-20190805/sub-20190805_ses-20190805A1A2_ephys.nwb: 2 issues
+2027-01-01 15:19:00,356 [    INFO] [20/434] sub-20190804/sub-20190804_ses-20190804A_ephys.nwb: 1 issue
+2027-01-01 15:19:00,854 [    INFO] [21/434] sub-20210429/sub-20210429_ses-20210429A1A2_ephys.nwb: 2 issues
+2027-01-01 15:19:02,420 [    INFO] [22/434] sub-20220524/sub-20220524_ses-20220524D_ephys.nwb: 1 issue
+2027-01-01 15:19:02,464 [    INFO] [23/434] sub-20201228/sub-20201228_ses-20201228B_ephys.nwb: 1 issue
+2027-01-01 15:19:11,945 [    INFO] [24/434] sub-20210429/sub-20210429_ses-20210429B_ephys.nwb: 1 issue
+2027-01-01 15:19:21,639 [    INFO] [25/434] sub-20220524/sub-20220524_ses-20220524A_ephys.nwb: 1 issue
+2027-01-01 15:19:38,096 [    INFO] [26/434] sub-20220524/sub-20220524_ses-20220524B_ephys.nwb: 1 issue
+2027-01-01 15:19:48,176 [    INFO] [27/434] sub-20210216/sub-20210216_ses-20210216A_ephys.nwb: 1 issue
+2027-01-01 15:19:56,208 [    INFO] [28/434] sub-20190804/sub-20190804_ses-20190804B_ephys.nwb: 1 issue
+2027-01-01 15:20:12,151 [    INFO] [29/434] sub-20190804/sub-20190804_ses-20190804C_ephys.nwb: 1 issue
+2027-01-01 15:20:14,581 [    INFO] [30/434] sub-20160713/sub-20160713_ses-20160713A_ephys.nwb: 1 issue
+2027-01-01 15:20:16,724 [    INFO] [31/434] sub-20191124/sub-20191124_ses-20191124C_ephys.nwb: 1 issue
+2027-01-01 15:21:22,480 [    INFO] [32/434] sub-20210506/sub-20210506_ses-20210506A_ephys.nwb: 1 issue
+2027-01-01 15:23:07,581 [    INFO] [33/434] sub-20160727/sub-20160727_ses-20160727A_ephys.nwb: 1 issue
+2027-01-01 15:23:14,883 [    INFO] [34/434] sub-20191124/sub-20191124_ses-20191124B_ephys.nwb: 1 issue
+2027-01-01 15:24:42,817 [    INFO] [35/434] sub-20160727/sub-20160727_ses-20160727B_ephys.nwb: 1 issue
+2027-01-01 15:24:43,542 [    INFO] [36/434] sub-20160713/sub-20160713_ses-20160713B_ephys.nwb: 1 issue
+2027-01-01 15:24:52,241 [    INFO] [37/434] sub-20211207/sub-20211207_ses-20211207A1A2_ephys.nwb: 2 issues
+2027-01-01 15:25:01,478 [    INFO] [38/434] sub-20160713/sub-20160713_ses-20160713C_ephys.nwb: 1 issue
+2027-01-01 15:25:04,233 [    INFO] [39/434] sub-20160727/sub-20160727_ses-20160727C_ephys.nwb: 1 issue
+2027-01-01 15:25:49,553 [    INFO] [40/434] sub-20160713/sub-20160713_ses-20160713D_ephys.nwb: 1 issue
+2027-01-01 15:25:51,925 [    INFO] [41/434] sub-20220531/sub-20220531_ses-20220531D_ephys.nwb: 1 issue
+2027-01-01 15:26:34,814 [    INFO] [42/434] sub-20220531/sub-20220531_ses-20220531C_ephys.nwb: 1 issue
+2027-01-01 15:26:56,029 [    INFO] [43/434] sub-20220531/sub-20220531_ses-20220531B_ephys.nwb: 1 issue
+2027-01-01 15:27:48,880 [    INFO] [44/434] sub-20220531/sub-20220531_ses-20220531A1_ephys.nwb: 1 issue
+2027-01-01 15:28:08,986 [    INFO] [45/434] sub-20160726/sub-20160726_ses-20160726A_ephys.nwb: 1 issue
+2027-01-01 15:28:47,714 [    INFO] [46/434] sub-20160726/sub-20160726_ses-20160726D_ephys.nwb: 1 issue
+2027-01-01 15:29:29,565 [    INFO] [47/434] sub-20160726/sub-20160726_ses-20160726B_ephys.nwb: 1 issue
+2027-01-01 15:30:33,530 [    INFO] [48/434] sub-20160726/sub-20160726_ses-20160726E_ephys.nwb: 1 issue
+2027-01-01 15:30:36,344 [    INFO] [49/434] sub-20160726/sub-20160726_ses-20160726C_ephys.nwb: 1 issue
+2027-01-01 15:30:38,488 [    INFO] [50/434] sub-20200805/sub-20200805_ses-20200805C_ephys.nwb: 1 issue
+2027-01-01 15:30:38,583 [    INFO] [51/434] sub-20200827/sub-20200827_ses-20200827B_ephys.nwb: 1 issue
+2027-01-01 15:30:38,718 [    INFO] [52/434] sub-20200805/sub-20200805_ses-20200805B_ephys.nwb: 1 issue
+2027-01-01 15:30:38,775 [    INFO] [53/434] sub-20200805/sub-20200805_ses-20200805A_ephys.nwb: 1 issue
+2027-01-01 15:30:40,425 [    INFO] [54/434] sub-20191105/sub-20191105_ses-20191105B_ephys.nwb: 1 issue
+2027-01-01 15:30:42,749 [    INFO] [55/434] sub-20200827/sub-20200827_ses-20200827A_ephys.nwb: 1 issue
+2027-01-01 15:30:44,776 [    INFO] [56/434] sub-20200708/sub-20200708_ses-20200708E_ephys.nwb: 1 issue
+2027-01-01 15:30:49,912 [    INFO] [57/434] sub-20200708/sub-20200708_ses-20200708B_ephys.nwb: 1 issue
+2027-01-01 15:30:50,140 [    INFO] [58/434] sub-20200708/sub-20200708_ses-20200708G_ephys.nwb: 1 issue
+2027-01-01 15:30:53,007 [    INFO] [59/434] sub-20200708/sub-20200708_ses-20200708C_ephys.nwb: 1 issue
+2027-01-01 15:30:54,671 [    INFO] [60/434] sub-20210503/sub-20210503_ses-20210503A1A2_ephys.nwb: 2 issues
+2027-01-01 15:30:56,679 [    INFO] [61/434] sub-20200708/sub-20200708_ses-20200708A_ephys.nwb: 1 issue
+2027-01-01 15:31:36,660 [    INFO] [62/434] sub-20191105/sub-20191105_ses-20191105C_ephys.nwb: 1 issue
+2027-01-01 15:31:37,612 [    INFO] [63/434] sub-20200708/sub-20200708_ses-20200708F_ephys.nwb: 1 issue
+2027-01-01 15:32:24,481 [    INFO] [64/434] sub-20191105/sub-20191105_ses-20191105A1A2_ephys.nwb: 2 issues
+2027-01-01 15:32:26,947 [    INFO] [65/434] sub-20211226/sub-20211226_ses-20211226B_ephys.nwb: 1 issue
+2027-01-01 15:32:28,804 [    INFO] [66/434] sub-20160728/sub-20160728_ses-20160728B_ephys.nwb: 1 issue
+2027-01-01 15:32:29,034 [    INFO] [67/434] sub-20220329/sub-20220329_ses-20220329A1A2_ephys.nwb: 2 issues
+2027-01-01 15:32:30,708 [    INFO] [68/434] sub-20211226/sub-20211226_ses-20211226A_ephys.nwb: 1 issue
+2027-01-01 15:32:34,988 [    INFO] [69/434] sub-20200708/sub-20200708_ses-20200708D_ephys.nwb: 1 issue
+2027-01-01 15:32:36,739 [    INFO] [70/434] sub-20210413/sub-20210413_ses-20210413B_ephys.nwb: 1 issue
+2027-01-01 15:32:48,254 [    INFO] [71/434] sub-20200312/sub-20200312_ses-20200312C_ephys.nwb: 1 issue
+2027-01-01 15:32:48,637 [    INFO] [72/434] sub-20210413/sub-20210413_ses-20210413A_ephys.nwb: 1 issue
+2027-01-01 15:33:57,274 [    INFO] [73/434] sub-20220329/sub-20220329_ses-20220329B1B2_ephys.nwb: 2 issues
+2027-01-01 15:34:08,526 [    INFO] [74/434] sub-20160728/sub-20160728_ses-20160728A_ephys.nwb: 1 issue
+2027-01-01 15:34:10,895 [    INFO] [75/434] sub-20200312/sub-20200312_ses-20200312E_ephys.nwb: 1 issue
+2027-01-01 15:34:11,210 [    INFO] [76/434] sub-20200312/sub-20200312_ses-20200312D_ephys.nwb: 1 issue
+2027-01-01 15:34:11,216 [    INFO] [77/434] sub-20200312/sub-20200312_ses-20200312B_ephys.nwb: 1 issue
+2027-01-01 15:34:17,786 [    INFO] [78/434] sub-20200312/sub-20200312_ses-20200312F_ephys.nwb: 1 issue
+2027-01-01 15:34:19,572 [    INFO] [79/434] sub-20200312/sub-20200312_ses-20200312G_ephys.nwb: 1 issue
+2027-01-01 15:34:21,581 [    INFO] [80/434] sub-20200818/sub-20200818_ses-20200818A_ephys.nwb: 1 issue
+2027-01-01 15:34:21,859 [    INFO] [81/434] sub-20200312/sub-20200312_ses-20200312A_ephys.nwb: 1 issue
+2027-01-01 15:34:28,409 [    INFO] [82/434] sub-20200106/sub-20200106_ses-20200106C_ephys.nwb: 1 issue
+2027-01-01 15:34:32,601 [    INFO] [83/434] sub-20220801/sub-20220801_ses-20220801C_ephys.nwb: 1 issue
+2027-01-01 15:34:34,821 [    INFO] [84/434] sub-20200106/sub-20200106_ses-20200106D_ephys.nwb: 1 issue
+2027-01-01 15:34:35,843 [    INFO] [85/434] sub-20200818/sub-20200818_ses-20200818C_ephys.nwb: 1 issue
+2027-01-01 15:34:46,415 [    INFO] [86/434] sub-20200106/sub-20200106_ses-20200106B_ephys.nwb: 1 issue
+2027-01-01 15:34:52,799 [    INFO] [87/434] sub-20210707/sub-20210707_ses-20210707A1A2_ephys.nwb: 2 issues
+2027-01-01 15:34:59,921 [    INFO] [88/434] sub-20220427/sub-20220427_ses-20220427B_ephys.nwb: 1 issue
+2027-01-01 15:35:16,843 [    INFO] [89/434] sub-20220427/sub-20220427_ses-20220427C_ephys.nwb: 1 issue
+2027-01-01 15:35:31,558 [    INFO] [90/434] sub-20220801/sub-20220801_ses-20220801B_ephys.nwb: 1 issue
+2027-01-01 15:35:51,137 [    INFO] [91/434] sub-20200818/sub-20200818_ses-20200818B_ephys.nwb: 1 issue
+2027-01-01 15:35:53,156 [    INFO] [92/434] sub-20220619/sub-20220619_ses-20220619C_ephys.nwb: 1 issue
+2027-01-01 15:35:53,453 [    INFO] [93/434] sub-20220619/sub-20220619_ses-20220619B_ephys.nwb: 1 issue
+2027-01-01 15:35:53,975 [    INFO] [94/434] sub-20220619/sub-20220619_ses-20220619A_ephys.nwb: 1 issue
+2027-01-01 15:36:17,460 [    INFO] [95/434] sub-20220427/sub-20220427_ses-20220427A_ephys.nwb: 1 issue
+2027-01-01 15:36:35,176 [    INFO] [96/434] sub-20220427/sub-20220427_ses-20220427D_ephys.nwb: 1 issue
+2027-01-01 15:36:56,736 [    INFO] [97/434] sub-20220801/sub-20220801_ses-20220801A_ephys.nwb: 1 issue
+2027-01-01 15:37:01,092 [    INFO] [98/434] sub-20191120/sub-20191120_ses-20191120D_ephys.nwb: 1 issue
+2027-01-01 15:37:02,991 [    INFO] [99/434] sub-20220106/sub-20220106_ses-20220106C_ephys.nwb: 1 issue
+2027-01-01 15:37:25,082 [    INFO] [100/434] sub-20191120/sub-20191120_ses-20191120C1C2_ephys.nwb: 2 issues
+2027-01-01 15:37:31,778 [    INFO] [101/434] sub-20200102/sub-20200102_ses-20200102A_ephys.nwb: 1 issue
+2027-01-01 15:37:42,464 [    INFO] [102/434] sub-20191120/sub-20191120_ses-20191120A_ephys.nwb: 1 issue
+2027-01-01 15:38:39,723 [    INFO] [103/434] sub-20200102/sub-20200102_ses-20200102B_ephys.nwb: 1 issue
+2027-01-01 15:38:48,353 [    INFO] [104/434] sub-20191120/sub-20191120_ses-20191120B1B2_ephys.nwb: 2 issues
+2027-01-01 15:39:29,668 [    INFO] [105/434] sub-20160725/sub-20160725_ses-20160725B_ephys.nwb: 1 issue
+2027-01-01 15:39:31,502 [    INFO] [106/434] sub-20220106/sub-20220106_ses-20220106D_ephys.nwb: 1 issue
+2027-01-01 15:40:51,820 [    INFO] [107/434] sub-20160725/sub-20160725_ses-20160725A_ephys.nwb: 1 issue
+2027-01-01 15:40:59,362 [    INFO] [108/434] sub-20210617/sub-20210617_ses-20210617A1A2_ephys.nwb: 2 issues
+2027-01-01 15:41:00,166 [    INFO] [109/434] sub-20210617/sub-20210617_ses-20210617B1B2_ephys.nwb: 2 issues
+2027-01-01 15:41:01,647 [    INFO] [110/434] sub-20210617/sub-20210617_ses-20210617C2_ephys.nwb: 1 issue
+2027-01-01 15:41:06,471 [    INFO] [111/434] sub-20201125/sub-20201125_ses-20201125E_ephys.nwb: 1 issue
+2027-01-01 15:41:08,455 [    INFO] [112/434] sub-20220106/sub-20220106_ses-20220106B_ephys.nwb: 1 issue
+2027-01-01 15:41:12,470 [    INFO] [113/434] sub-20220106/sub-20220106_ses-20220106A_ephys.nwb: 1 issue
+2027-01-01 15:41:28,421 [    INFO] [114/434] sub-20201125/sub-20201125_ses-20201125F_ephys.nwb: 1 issue
+2027-01-01 15:41:33,906 [    INFO] [115/434] sub-20220330/sub-20220330_ses-20220330A1A2_ephys.nwb: 2 issues
+2027-01-01 15:41:35,724 [    INFO] [116/434] sub-20201125/sub-20201125_ses-20201125A_ephys.nwb: 1 issue
+2027-01-01 15:43:15,322 [    INFO] [117/434] sub-20201125/sub-20201125_ses-20201125B_ephys.nwb: 1 issue
+2027-01-01 15:44:19,057 [    INFO] [118/434] sub-20190409/sub-20190409_ses-20190409B1B2_ephys.nwb: 2 issues
+2027-01-01 15:50:40,081 [    INFO] [119/434] sub-20190409/sub-20190409_ses-20190409A1A2_ephys.nwb: 2 issues
+2027-01-01 15:50:42,918 [    INFO] [120/434] sub-20160830/sub-20160830_ses-20160830D_ephys.nwb: 1 issue
+2027-01-01 15:50:43,119 [    INFO] [121/434] sub-20160830/sub-20160830_ses-20160830C_ephys.nwb: 1 issue
+2027-01-01 15:50:43,351 [    INFO] [122/434] sub-20160830/sub-20160830_ses-20160830B_ephys.nwb: 1 issue
+2027-01-01 15:51:27,696 [    INFO] [123/434] sub-20201125/sub-20201125_ses-20201125D_ephys.nwb: 1 issue
+2027-01-01 15:51:32,527 [    INFO] [124/434] sub-20201125/sub-20201125_ses-20201125C_ephys.nwb: 1 issue
+2027-01-01 15:51:34,739 [    INFO] [125/434] sub-20190722/sub-20190722_ses-20190722D_ephys.nwb: 1 issue
+2027-01-01 15:51:34,995 [    INFO] [126/434] sub-20190722/sub-20190722_ses-20190722A2_ephys.nwb: 1 issue
+2027-01-01 15:51:35,226 [    INFO] [127/434] sub-20190722/sub-20190722_ses-20190722B_ephys.nwb: 1 issue
+2027-01-01 15:52:51,382 [    INFO] [128/434] sub-20160830/sub-20160830_ses-20160830E_ephys.nwb: 1 issue
+2027-01-01 15:54:34,317 [    INFO] [129/434] sub-20160830/sub-20160830_ses-20160830F_ephys.nwb: 1 issue
+2027-01-01 15:54:37,188 [    INFO] [130/434] sub-20160830/sub-20160830_ses-20160830G_ephys.nwb: 1 issue
+2027-01-01 15:54:39,106 [    INFO] [131/434] sub-20160830/sub-20160830_ses-20160830A_ephys.nwb: 1 issue
+2027-01-01 15:54:39,341 [    INFO] [132/434] sub-20190722/sub-20190722_ses-20190722C_ephys.nwb: 1 issue
+2027-01-01 15:54:40,366 [    INFO] [133/434] sub-20200306/sub-20200306_ses-20200306B_ephys.nwb: 1 issue
+2027-01-01 15:54:40,444 [    INFO] [134/434] sub-20200306/sub-20200306_ses-20200306A_ephys.nwb: 1 issue
+2027-01-01 15:54:41,292 [    INFO] [135/434] sub-20190806/sub-20190806_ses-20190806C_ephys.nwb: 1 issue
+2027-01-01 15:54:41,584 [    INFO] [136/434] sub-20190806/sub-20190806_ses-20190806D_ephys.nwb: 1 issue
+2027-01-01 15:54:41,684 [    INFO] [137/434] sub-20211229/sub-20211229_ses-20211229B_ephys.nwb: 1 issue
+2027-01-01 15:54:41,868 [    INFO] [138/434] sub-20190806/sub-20190806_ses-20190806B1B2_ephys.nwb: 2 issues
+2027-01-01 15:54:47,788 [    INFO] [139/434] sub-20211229/sub-20211229_ses-20211229A_ephys.nwb: 1 issue
+2027-01-01 15:54:56,642 [    INFO] [140/434] sub-20200306/sub-20200306_ses-20200306C_ephys.nwb: 1 issue
+2027-01-01 15:54:58,844 [    INFO] [141/434] sub-20200701/sub-20200701_ses-20200701C_ephys.nwb: 1 issue
+2027-01-01 15:55:03,516 [    INFO] [142/434] sub-20200701/sub-20200701_ses-20200701A_ephys.nwb: 1 issue
+2027-01-01 15:55:07,515 [    INFO] [143/434] sub-20200701/sub-20200701_ses-20200701D_ephys.nwb: 1 issue
+2027-01-01 15:55:08,971 [    INFO] [144/434] sub-20210922/sub-20210922_ses-20210922B1B2_ephys.nwb: 2 issues
+2027-01-01 15:55:14,294 [    INFO] [145/434] sub-20200701/sub-20200701_ses-20200701B_ephys.nwb: 1 issue
+2027-01-01 15:55:19,233 [    INFO] [146/434] sub-20220418/sub-20220418_ses-20220418A1A2_ephys.nwb: 2 issues
+2027-01-01 15:55:35,083 [    INFO] [147/434] sub-20190806/sub-20190806_ses-20190806A_ephys.nwb: 1 issue
+2027-01-01 15:55:37,271 [    INFO] [148/434] sub-20210922/sub-20210922_ses-20210922A1A2_ephys.nwb: 2 issues
+2027-01-01 15:55:37,971 [    INFO] [149/434] sub-20210110/sub-20210110_ses-20210110B_ephys.nwb: 1 issue
+2027-01-01 15:55:42,141 [    INFO] [150/434] sub-20201116/sub-20201116_ses-20201116B_ephys.nwb: 1 issue
+2027-01-01 15:55:44,432 [    INFO] [151/434] sub-20201116/sub-20201116_ses-20201116A_ephys.nwb: 1 issue
+2027-01-01 15:55:44,565 [    INFO] [152/434] sub-20210110/sub-20210110_ses-20210110C_ephys.nwb: 1 issue
+2027-01-01 15:55:49,877 [    INFO] [153/434] sub-20220112/sub-20220112_ses-20220112C_ephys.nwb: 1 issue
+2027-01-01 15:55:53,007 [    INFO] [154/434] sub-20210110/sub-20210110_ses-20210110F_ephys.nwb: 1 issue
+2027-01-01 15:55:54,294 [    INFO] [155/434] sub-20220112/sub-20220112_ses-20220112A_ephys.nwb: 1 issue
+2027-01-01 15:56:04,635 [    INFO] [156/434] sub-20210110/sub-20210110_ses-20210110E_ephys.nwb: 1 issue
+2027-01-01 15:56:05,362 [    INFO] [157/434] sub-20210110/sub-20210110_ses-20210110D_ephys.nwb: 1 issue
+2027-01-01 15:56:07,307 [    INFO] [158/434] sub-20190813/sub-20190813_ses-20190813C_ephys.nwb: 1 issue
+2027-01-01 15:56:07,412 [    INFO] [159/434] sub-20190813/sub-20190813_ses-20190813A_ephys.nwb: 1 issue
+2027-01-01 15:56:28,219 [    INFO] [160/434] sub-20210110/sub-20210110_ses-20210110G_ephys.nwb: 1 issue
+2027-01-01 15:56:30,184 [    INFO] [161/434] sub-20190401/sub-20190401_ses-20190401C2_ephys.nwb: 1 issue
+2027-01-01 15:56:32,150 [    INFO] [162/434] sub-20220112/sub-20220112_ses-20220112B_ephys.nwb: 1 issue
+2027-01-01 15:56:32,377 [    INFO] [163/434] sub-20210110/sub-20210110_ses-20210110A_ephys.nwb: 1 issue
+2027-01-01 15:56:34,900 [    INFO] [164/434] sub-20160720/sub-20160720_ses-20160720A1_ephys.nwb: 1 issue
+2027-01-01 15:56:35,188 [    INFO] [165/434] sub-20160720/sub-20160720_ses-20160720C_ephys.nwb: 1 issue
+2027-01-01 15:56:37,590 [    INFO] [166/434] sub-20160720/sub-20160720_ses-20160720B_ephys.nwb: 1 issue
+2027-01-01 15:56:38,690 [    INFO] [167/434] sub-20190401/sub-20190401_ses-20190401D1D2_ephys.nwb: 2 issues
+2027-01-01 15:58:01,750 [    INFO] [168/434] sub-20190401/sub-20190401_ses-20190401B1B2_ephys.nwb: 2 issues
+2027-01-01 15:59:18,769 [    INFO] [169/434] sub-20190401/sub-20190401_ses-20190401A1_ephys.nwb: 1 issue
+2027-01-01 15:59:21,897 [    INFO] [170/434] sub-20160720/sub-20160720_ses-20160720A2_ephys.nwb: 1 issue
+2027-01-01 16:00:06,962 [    INFO] [171/434] sub-20160720/sub-20160720_ses-20160720F_ephys.nwb: 1 issue
+2027-01-01 16:01:42,069 [    INFO] [172/434] sub-20160720/sub-20160720_ses-20160720E_ephys.nwb: 1 issue
+2027-01-01 16:01:49,248 [    INFO] [173/434] sub-20160720/sub-20160720_ses-20160720A_ephys.nwb: 1 issue
+2027-01-01 16:01:51,590 [    INFO] [174/434] sub-20190729/sub-20190729_ses-20190729B1B2_ephys.nwb: 2 issues
+2027-01-01 16:01:51,969 [    INFO] [175/434] sub-20160721/sub-20160721_ses-20160721I_ephys.nwb: 1 issue
+2027-01-01 16:02:00,669 [    INFO] [176/434] sub-20160720/sub-20160720_ses-20160720D_ephys.nwb: 1 issue
+2027-01-01 16:02:03,105 [    INFO] [177/434] sub-20160721/sub-20160721_ses-20160721D_ephys.nwb: 1 issue
+2027-01-01 16:02:03,204 [    INFO] [178/434] sub-20160721/sub-20160721_ses-20160721G_ephys.nwb: 1 issue
+2027-01-01 16:02:03,569 [    INFO] [179/434] sub-20160721/sub-20160721_ses-20160721H_ephys.nwb: 1 issue
+2027-01-01 16:03:47,832 [    INFO] [180/434] sub-20190729/sub-20190729_ses-20190729A_ephys.nwb: 1 issue
+2027-01-01 16:03:50,525 [    INFO] [181/434] sub-20160721/sub-20160721_ses-20160721E_ephys.nwb: 1 issue
+2027-01-01 16:03:52,219 [    INFO] [182/434] sub-20160721/sub-20160721_ses-20160721A_ephys.nwb: 1 issue
+2027-01-01 16:03:55,155 [    INFO] [183/434] sub-20210923/sub-20210923_ses-20210923A1A2_ephys.nwb: 2 issues
+2027-01-01 16:05:39,010 [    INFO] [184/434] sub-20160721/sub-20160721_ses-20160721F_ephys.nwb: 1 issue
+2027-01-01 16:07:30,039 [    INFO] [185/434] sub-20160721/sub-20160721_ses-20160721B_ephys.nwb: 1 issue
+2027-01-01 16:10:48,411 [    INFO] [186/434] sub-20160721/sub-20160721_ses-20160721C_ephys.nwb: 1 issue
+2027-01-01 16:10:51,360 [    INFO] [187/434] sub-20160712/sub-20160712_ses-20160712D_ephys.nwb: 1 issue
+2027-01-01 16:10:59,530 [    INFO] [188/434] sub-20190529/sub-20190529_ses-20190529C_ephys.nwb: 1 issue
+2027-01-01 16:11:08,193 [    INFO] [189/434] sub-20190529/sub-20190529_ses-20190529A1A2_ephys.nwb: 2 issues
+2027-01-01 16:11:29,652 [    INFO] [190/434] sub-20190529/sub-20190529_ses-20190529E_ephys.nwb: 1 issue
+2027-01-01 16:11:59,236 [    INFO] [191/434] sub-20190529/sub-20190529_ses-20190529D_ephys.nwb: 1 issue
+2027-01-01 16:12:16,252 [    INFO] [192/434] sub-20190529/sub-20190529_ses-20190529B_ephys.nwb: 1 issue
+2027-01-01 16:12:18,255 [    INFO] [193/434] sub-20190408/sub-20190408_ses-20190408A1_ephys.nwb: 1 issue
+2027-01-01 16:12:21,571 [    INFO] [194/434] sub-20190408/sub-20190408_ses-20190408C1_ephys.nwb: 1 issue
+2027-01-01 16:12:40,600 [    INFO] [195/434] sub-20210616/sub-20210616_ses-20210616A1A2_ephys.nwb: 2 issues
+2027-01-01 16:13:41,202 [    INFO] [196/434] sub-20190513/sub-20190513_ses-20190513C_ephys.nwb: 1 issue
+2027-01-01 16:14:23,731 [    INFO] [197/434] sub-20160712/sub-20160712_ses-20160712C_ephys.nwb: 1 issue
+2027-01-01 16:14:24,395 [    INFO] [198/434] sub-20210616/sub-20210616_ses-20210616B1B2_ephys.nwb: 2 issues
+2027-01-01 16:14:55,556 [    INFO] [199/434] sub-20190319/sub-20190319_ses-20190319A1A2_ephys.nwb: 2 issues
+2027-01-01 16:16:21,276 [    INFO] [200/434] sub-20160712/sub-20160712_ses-20160712B_ephys.nwb: 1 issue
+2027-01-01 16:16:28,149 [    INFO] [201/434] sub-20190319/sub-20190319_ses-20190319C1C2_ephys.nwb: 2 issues
+2027-01-01 16:16:42,511 [    INFO] [202/434] sub-20190319/sub-20190319_ses-20190319D1D2_ephys.nwb: 2 issues
+2027-01-01 16:16:43,722 [    INFO] [203/434] sub-20160712/sub-20160712_ses-20160712A_ephys.nwb: 1 issue
+2027-01-01 16:16:46,197 [    INFO] [204/434] sub-20190319/sub-20190319_ses-20190319B1B2_ephys.nwb: 2 issues
+2027-01-01 16:16:51,273 [    INFO] [205/434] sub-20200307/sub-20200307_ses-20200307A_ephys.nwb: 1 issue
+2027-01-01 16:18:52,993 [    INFO] [206/434] sub-20190408/sub-20190408_ses-20190408B1_ephys.nwb: 1 issue
+2027-01-01 16:18:55,048 [    INFO] [207/434] sub-20200310/sub-20200310_ses-20200310A_ephys.nwb: 1 issue
+2027-01-01 16:18:55,462 [    INFO] [208/434] sub-20200310/sub-20200310_ses-20200310F_ephys.nwb: 1 issue
+2027-01-01 16:18:55,838 [    INFO] [209/434] sub-20220616/sub-20220616_ses-20220616A_ephys.nwb: 1 issue
+2027-01-01 16:18:55,985 [    INFO] [210/434] sub-20200310/sub-20200310_ses-20200310E_ephys.nwb: 1 issue
+2027-01-01 16:18:56,883 [    INFO] [211/434] sub-20220616/sub-20220616_ses-20220616E_ephys.nwb: 1 issue
+2027-01-01 16:18:58,829 [    INFO] [212/434] sub-20200310/sub-20200310_ses-20200310D_ephys.nwb: 1 issue
+2027-01-01 16:19:00,391 [    INFO] [213/434] sub-20200310/sub-20200310_ses-20200310B_ephys.nwb: 1 issue
+2027-01-01 16:19:11,018 [    INFO] [214/434] sub-20200310/sub-20200310_ses-20200310C_ephys.nwb: 1 issue
+2027-01-01 16:19:22,362 [    INFO] [215/434] sub-20200310/sub-20200310_ses-20200310G_ephys.nwb: 1 issue
+2027-01-01 16:19:24,557 [    INFO] [216/434] sub-20220525/sub-20220525_ses-20220525E_ephys.nwb: 1 issue
+2027-01-01 16:19:24,559 [    INFO] [217/434] sub-20220616/sub-20220616_ses-20220616B_ephys.nwb: 1 issue
+2027-01-01 16:19:40,835 [    INFO] [218/434] sub-20220525/sub-20220525_ses-20220525C_ephys.nwb: 1 issue
+2027-01-01 16:19:41,449 [    INFO] [219/434] sub-20220616/sub-20220616_ses-20220616D_ephys.nwb: 1 issue
+2027-01-01 16:19:43,297 [    INFO] [220/434] sub-20220525/sub-20220525_ses-20220525F_ephys.nwb: 1 issue
+2027-01-01 16:19:57,009 [    INFO] [221/434] sub-20220616/sub-20220616_ses-20220616C_ephys.nwb: 1 issue
+2027-01-01 16:19:59,256 [    INFO] [222/434] sub-20201123/sub-20201123_ses-20201123A_ephys.nwb: 1 issue
+2027-01-01 16:20:09,545 [    INFO] [223/434] sub-20220525/sub-20220525_ses-20220525G_ephys.nwb: 1 issue
+2027-01-01 16:20:13,043 [    INFO] [224/434] sub-20220525/sub-20220525_ses-20220525D_ephys.nwb: 1 issue
+2027-01-01 16:20:14,821 [    INFO] [225/434] sub-20220117/sub-20220117_ses-20220117D_ephys.nwb: 1 issue
+2027-01-01 16:20:16,083 [    INFO] [226/434] sub-20201123/sub-20201123_ses-20201123B_ephys.nwb: 1 issue
+2027-01-01 16:20:16,213 [    INFO] [227/434] sub-20201123/sub-20201123_ses-20201123C_ephys.nwb: 1 issue
+2027-01-01 16:20:16,670 [    INFO] [228/434] sub-20220525/sub-20220525_ses-20220525A_ephys.nwb: 1 issue
+2027-01-01 16:20:18,600 [    INFO] [229/434] sub-20220117/sub-20220117_ses-20220117A_ephys.nwb: 1 issue
+2027-01-01 16:20:18,777 [    INFO] [230/434] sub-20220117/sub-20220117_ses-20220117C_ephys.nwb: 1 issue
+2027-01-01 16:20:19,031 [    INFO] [231/434] sub-20220117/sub-20220117_ses-20220117B_ephys.nwb: 1 issue
+2027-01-01 16:20:28,079 [    INFO] [232/434] sub-20221229/sub-20221229_ses-20221229B_ephys.nwb: 1 issue
+2027-01-01 16:21:29,297 [    INFO] [233/434] sub-20220525/sub-20220525_ses-20220525B_ephys.nwb: 1 issue
+2027-01-01 16:21:32,044 [    INFO] [234/434] sub-20160801/sub-20160801_ses-20160801F_ephys.nwb: 1 issue
+2027-01-01 16:21:32,513 [    INFO] [235/434] sub-20160801/sub-20160801_ses-20160801A_ephys.nwb: 1 issue
+2027-01-01 16:21:37,830 [    INFO] [236/434] sub-20221229/sub-20221229_ses-20221229F_ephys.nwb: 1 issue
+2027-01-01 16:22:25,354 [    INFO] [237/434] sub-20221229/sub-20221229_ses-20221229E_ephys.nwb: 1 issue
+2027-01-01 16:22:46,043 [    INFO] [238/434] sub-20160801/sub-20160801_ses-20160801B_ephys.nwb: 1 issue
+2027-01-01 16:22:50,173 [    INFO] [239/434] sub-20221229/sub-20221229_ses-20221229D_ephys.nwb: 1 issue
+2027-01-01 16:23:21,371 [    INFO] [240/434] sub-20221229/sub-20221229_ses-20221229C_ephys.nwb: 1 issue
+2027-01-01 16:24:30,058 [    INFO] [241/434] sub-20221229/sub-20221229_ses-20221229A_ephys.nwb: 1 issue
+2027-01-01 16:24:32,790 [    INFO] [242/434] sub-20160801/sub-20160801_ses-20160801C_ephys.nwb: 1 issue
+2027-01-01 16:24:34,786 [    INFO] [243/434] sub-20160801/sub-20160801_ses-20160801D_ephys.nwb: 1 issue
+2027-01-01 16:24:35,276 [    INFO] [244/434] sub-20190812/sub-20190812_ses-20190812B_ephys.nwb: 1 issue
+2027-01-01 16:24:36,746 [    INFO] [245/434] sub-20190812/sub-20190812_ses-20190812C_ephys.nwb: 1 issue
+2027-01-01 16:24:36,977 [    INFO] [246/434] sub-20211227/sub-20211227_ses-20211227A_ephys.nwb: 1 issue
+2027-01-01 16:24:41,513 [    INFO] [247/434] sub-20220419/sub-20220419_ses-20220419A_ephys.nwb: 1 issue
+2027-01-01 16:24:41,582 [    INFO] [248/434] sub-20211227/sub-20211227_ses-20211227B_ephys.nwb: 1 issue
+2027-01-01 16:24:59,097 [    INFO] [249/434] sub-20211227/sub-20211227_ses-20211227C_ephys.nwb: 1 issue
+2027-01-01 16:26:09,841 [    INFO] [250/434] sub-20190812/sub-20190812_ses-20190812A_ephys.nwb: 1 issue
+2027-01-01 16:26:21,908 [    INFO] [251/434] sub-20160801/sub-20160801_ses-20160801E_ephys.nwb: 1 issue
+2027-01-01 16:26:23,894 [    INFO] [252/434] sub-20220722/sub-20220722_ses-20220722A_ephys.nwb: 1 issue
+2027-01-01 16:27:00,916 [    INFO] [253/434] sub-20220722/sub-20220722_ses-20220722B_ephys.nwb: 1 issue
+2027-01-01 16:27:57,182 [    INFO] [254/434] sub-20160802/sub-20160802_ses-20160802E_ephys.nwb: 1 issue
+2027-01-01 16:28:00,977 [    INFO] [255/434] sub-20220722/sub-20220722_ses-20220722C_ephys.nwb: 1 issue
+2027-01-01 16:28:12,996 [    INFO] [256/434] sub-20160802/sub-20160802_ses-20160802C_ephys.nwb: 1 issue
+2027-01-01 16:28:26,057 [    INFO] [257/434] sub-20160731/sub-20160731_ses-20160731B_ephys.nwb: 1 issue
+2027-01-01 16:28:28,000 [    INFO] [258/434] sub-20220110/sub-20220110_ses-20220110B_ephys.nwb: 1 issue
+2027-01-01 16:29:00,225 [    INFO] [259/434] sub-20160731/sub-20160731_ses-20160731D_ephys.nwb: 1 issue
+2027-01-01 16:29:46,676 [    INFO] [260/434] sub-20160802/sub-20160802_ses-20160802B_ephys.nwb: 1 issue
+2027-01-01 16:30:03,423 [    INFO] [261/434] sub-20160731/sub-20160731_ses-20160731C_ephys.nwb: 1 issue
+2027-01-01 16:30:24,437 [    INFO] [262/434] sub-20160731/sub-20160731_ses-20160731A_ephys.nwb: 1 issue
+2027-01-01 16:32:10,380 [    INFO] [263/434] sub-20160802/sub-20160802_ses-20160802D_ephys.nwb: 1 issue
+2027-01-01 16:32:19,755 [    INFO] [264/434] sub-20220110/sub-20220110_ses-20220110A_ephys.nwb: 1 issue
+2027-01-01 16:33:15,949 [    INFO] [265/434] sub-20160731/sub-20160731_ses-20160731E_ephys.nwb: 1 issue
+2027-01-01 16:33:45,380 [    INFO] [266/434] sub-20160802/sub-20160802_ses-20160802A_ephys.nwb: 1 issue
+2027-01-01 16:33:50,945 [    INFO] [267/434] sub-20221225/sub-20221225_ses-20221225A_ephys.nwb: 1 issue
+2027-01-01 16:33:53,808 [    INFO] [268/434] sub-20210105/sub-20210105_ses-20210105A_ephys.nwb: 1 issue
+2027-01-01 16:33:57,498 [    INFO] [269/434] sub-20210105/sub-20210105_ses-20210105E_ephys.nwb: 1 issue
+2027-01-01 16:33:58,185 [    INFO] [270/434] sub-20210105/sub-20210105_ses-20210105D_ephys.nwb: 1 issue
+2027-01-01 16:34:02,366 [    INFO] [271/434] sub-20210411/sub-20210411_ses-20210411B_ephys.nwb: 1 issue
+2027-01-01 16:34:10,948 [    INFO] [272/434] sub-20210105/sub-20210105_ses-20210105C_ephys.nwb: 1 issue
+2027-01-01 16:34:12,867 [    INFO] [273/434] sub-20210411/sub-20210411_ses-20210411E_ephys.nwb: 1 issue
+2027-01-01 16:34:16,775 [    INFO] [274/434] sub-20210105/sub-20210105_ses-20210105B_ephys.nwb: 1 issue
+2027-01-01 16:34:18,598 [    INFO] [275/434] sub-20210411/sub-20210411_ses-20210411D_ephys.nwb: 1 issue
+2027-01-01 16:34:19,852 [    INFO] [276/434] sub-20210411/sub-20210411_ses-20210411C_ephys.nwb: 1 issue
+2027-01-01 16:34:39,063 [    INFO] [277/434] sub-20221225/sub-20221225_ses-20221225B_ephys.nwb: 1 issue
+2027-01-01 16:34:41,221 [    INFO] [278/434] sub-20220723/sub-20220723_ses-20220723A_ephys.nwb: 1 issue
+2027-01-01 16:34:44,680 [    INFO] [279/434] sub-20210411/sub-20210411_ses-20210411A_ephys.nwb: 1 issue
+2027-01-01 16:34:55,028 [    INFO] [280/434] sub-20210411/sub-20210411_ses-20210411F_ephys.nwb: 1 issue
+2027-01-01 16:34:57,113 [    INFO] [281/434] sub-20220723/sub-20220723_ses-20220723B_ephys.nwb: 1 issue
+2027-01-01 16:35:10,971 [    INFO] [282/434] sub-20220802/sub-20220802_ses-20220802B_ephys.nwb: 1 issue
+2027-01-01 16:35:11,412 [    INFO] [283/434] sub-20220723/sub-20220723_ses-20220723D_ephys.nwb: 1 issue
+2027-01-01 16:35:14,219 [    INFO] [284/434] sub-20220726/sub-20220726_ses-20220726A_ephys.nwb: 1 issue
+2027-01-01 16:35:15,004 [    INFO] [285/434] sub-20220723/sub-20220723_ses-20220723E_ephys.nwb: 1 issue
+2027-01-01 16:35:16,359 [    INFO] [286/434] sub-20220113/sub-20220113_ses-20220113C_ephys.nwb: 1 issue
+2027-01-01 16:35:17,130 [    INFO] [287/434] sub-20210428/sub-20210428_ses-20210428C_ephys.nwb: 1 issue
+2027-01-01 16:35:20,950 [    INFO] [288/434] sub-20220113/sub-20220113_ses-20220113B_ephys.nwb: 1 issue
+2027-01-01 16:35:24,194 [    INFO] [289/434] sub-20220802/sub-20220802_ses-20220802A_ephys.nwb: 1 issue
+2027-01-01 16:35:32,927 [    INFO] [290/434] sub-20220113/sub-20220113_ses-20220113A_ephys.nwb: 1 issue
+2027-01-01 16:35:53,622 [    INFO] [291/434] sub-20220723/sub-20220723_ses-20220723C_ephys.nwb: 1 issue
+2027-01-01 16:35:55,573 [    INFO] [292/434] sub-20210428/sub-20210428_ses-20210428B_ephys.nwb: 1 issue
+2027-01-01 16:35:55,650 [    INFO] [293/434] sub-20210428/sub-20210428_ses-20210428A_ephys.nwb: 1 issue
+2027-01-01 16:35:56,426 [    INFO] [294/434] sub-20190402/sub-20190402_ses-20190402C1C2_ephys.nwb: 2 issues
+2027-01-01 16:35:57,696 [    INFO] [295/434] sub-20220802/sub-20220802_ses-20220802C_ephys.nwb: 1 issue
+2027-01-01 16:36:00,152 [    INFO] [296/434] sub-20190410/sub-20190410_ses-20190410B1B2_ephys.nwb: 2 issues
+2027-01-01 16:36:07,786 [    INFO] [297/434] sub-20210124/sub-20210124_ses-20210124D_ephys.nwb: 1 issue
+2027-01-01 16:36:10,067 [    INFO] [298/434] sub-20190402/sub-20190402_ses-20190402B1B2_ephys.nwb: 2 issues
+2027-01-01 16:36:33,667 [    INFO] [299/434] sub-20210124/sub-20210124_ses-20210124C_ephys.nwb: 1 issue
+2027-01-01 16:36:35,104 [    INFO] [300/434] sub-20210124/sub-20210124_ses-20210124B_ephys.nwb: 1 issue
+2027-01-01 16:36:57,319 [    INFO] [301/434] sub-20210124/sub-20210124_ses-20210124A_ephys.nwb: 1 issue
+2027-01-01 16:39:14,198 [    INFO] [302/434] sub-20190402/sub-20190402_ses-20190402A1_ephys.nwb: 1 issue
+2027-01-01 16:39:16,645 [    INFO] [303/434] sub-20210614/sub-20210614_ses-20210614A1A2_ephys.nwb: 2 issues
+2027-01-01 16:39:17,461 [    INFO] [304/434] sub-20211221/sub-20211221_ses-20211221B1B2_ephys.nwb: 2 issues
+2027-01-01 16:40:18,131 [    INFO] [305/434] sub-20211221/sub-20211221_ses-20211221A1A2_ephys.nwb: 2 issues
+2027-01-01 16:41:03,906 [    INFO] [306/434] sub-20190410/sub-20190410_ses-20190410A1A2_ephys.nwb: 2 issues
+2027-01-01 16:41:05,994 [    INFO] [307/434] sub-20200706/sub-20200706_ses-20200706C_ephys.nwb: 1 issue
+2027-01-01 16:41:06,054 [    INFO] [308/434] sub-20200706/sub-20200706_ses-20200706A_ephys.nwb: 1 issue
+2027-01-01 16:41:07,890 [    INFO] [309/434] sub-20211220/sub-20211220_ses-20211220B_ephys.nwb: 1 issue
+2027-01-01 16:41:15,398 [    INFO] [310/434] sub-20200706/sub-20200706_ses-20200706D_ephys.nwb: 1 issue
+2027-01-01 16:41:16,745 [    INFO] [311/434] sub-20200706/sub-20200706_ses-20200706E_ephys.nwb: 1 issue
+2027-01-01 16:41:19,321 [    INFO] [312/434] sub-20210203/sub-20210203_ses-20210203C_ephys.nwb: 1 issue
+2027-01-01 16:41:21,672 [    INFO] [313/434] sub-20210203/sub-20210203_ses-20210203A_ephys.nwb: 1 issue
+2027-01-01 16:41:21,913 [    INFO] [314/434] sub-20211220/sub-20211220_ses-20211220A_ephys.nwb: 1 issue
+2027-01-01 16:41:25,249 [    INFO] [315/434] sub-20200706/sub-20200706_ses-20200706B_ephys.nwb: 1 issue
+2027-01-01 16:41:32,351 [    INFO] [316/434] sub-20210203/sub-20210203_ses-20210203B_ephys.nwb: 1 issue
+2027-01-01 16:43:08,364 [    INFO] [317/434] sub-20160829/sub-20160829_ses-20160829H_ephys.nwb: 1 issue
+2027-01-01 16:43:10,157 [    INFO] [318/434] sub-20200707/sub-20200707_ses-20200707D_ephys.nwb: 1 issue
+2027-01-01 16:43:11,955 [    INFO] [319/434] sub-20200707/sub-20200707_ses-20200707A_ephys.nwb: 1 issue
+2027-01-01 16:43:14,484 [    INFO] [320/434] sub-20160829/sub-20160829_ses-20160829D_ephys.nwb: 1 issue
+2027-01-01 16:43:18,740 [    INFO] [321/434] sub-20160829/sub-20160829_ses-20160829E_ephys.nwb: 1 issue
+2027-01-01 16:43:34,489 [    INFO] [322/434] sub-20160829/sub-20160829_ses-20160829G_ephys.nwb: 1 issue
+2027-01-01 16:43:40,935 [    INFO] [323/434] sub-20160829/sub-20160829_ses-20160829F_ephys.nwb: 1 issue
+2027-01-01 16:44:37,783 [    INFO] [324/434] sub-20160829/sub-20160829_ses-20160829B_ephys.nwb: 1 issue
+2027-01-01 16:45:19,920 [    INFO] [325/434] sub-20160829/sub-20160829_ses-20160829C_ephys.nwb: 1 issue
+2027-01-01 16:45:21,946 [    INFO] [326/434] sub-20200707/sub-20200707_ses-20200707C_ephys.nwb: 1 issue
+2027-01-01 16:45:22,237 [    INFO] [327/434] sub-20191119/sub-20191119_ses-20191119C_ephys.nwb: 1 issue
+2027-01-01 16:45:32,840 [    INFO] [328/434] sub-20160829/sub-20160829_ses-20160829A_ephys.nwb: 1 issue
+2027-01-01 16:45:33,271 [    INFO] [329/434] sub-20200707/sub-20200707_ses-20200707E_ephys.nwb: 1 issue
+2027-01-01 16:45:35,242 [    INFO] [330/434] sub-20190527/sub-20190527_ses-20190527B_ephys.nwb: 1 issue
+2027-01-01 16:45:35,499 [    INFO] [331/434] sub-20210123/sub-20210123_ses-20210123A_ephys.nwb: 1 issue
+2027-01-01 16:45:46,143 [    INFO] [332/434] sub-20191119/sub-20191119_ses-20191119B_ephys.nwb: 1 issue
+2027-01-01 16:45:47,040 [    INFO] [333/434] sub-20190527/sub-20190527_ses-20190527C_ephys.nwb: 1 issue
+2027-01-01 16:45:55,976 [    INFO] [334/434] sub-20210123/sub-20210123_ses-20210123C_ephys.nwb: 1 issue
+2027-01-01 16:45:58,142 [    INFO] [335/434] sub-20191119/sub-20191119_ses-20191119A_ephys.nwb: 1 issue
+2027-01-01 16:46:02,252 [    INFO] [336/434] sub-20210123/sub-20210123_ses-20210123D_ephys.nwb: 1 issue
+2027-01-01 16:46:12,611 [    INFO] [337/434] sub-20210123/sub-20210123_ses-20210123B_ephys.nwb: 1 issue
+2027-01-01 16:46:28,256 [    INFO] [338/434] sub-20220731/sub-20220731_ses-20220731A_ephys.nwb: 1 issue
+2027-01-01 16:46:34,677 [    INFO] [339/434] sub-20200630/sub-20200630_ses-20200630D_ephys.nwb: 1 issue
+2027-01-01 16:49:19,681 [    INFO] [340/434] sub-20190527/sub-20190527_ses-20190527A_ephys.nwb: 1 issue
+2027-01-01 16:49:22,581 [    INFO] [341/434] sub-20190325/sub-20190325_ses-20190325A1A2_ephys.nwb: 2 issues
+2027-01-01 16:49:29,387 [    INFO] [342/434] sub-20200630/sub-20200630_ses-20200630A_ephys.nwb: 1 issue
+2027-01-01 16:49:30,813 [    INFO] [343/434] sub-20220116/sub-20220116_ses-20220116A_ephys.nwb: 1 issue
+2027-01-01 16:49:39,923 [    INFO] [344/434] sub-20190325/sub-20190325_ses-20190325B1B2_ephys.nwb: 2 issues
+2027-01-01 16:49:42,108 [    INFO] [345/434] sub-20220116/sub-20220116_ses-20220116B_ephys.nwb: 1 issue
+2027-01-01 16:49:52,015 [    INFO] [346/434] sub-20190325/sub-20190325_ses-20190325D2_ephys.nwb: 1 issue
+2027-01-01 16:49:52,497 [    INFO] [347/434] sub-20200630/sub-20200630_ses-20200630B1B2_ephys.nwb: 2 issues
+2027-01-01 16:49:53,707 [    INFO] [348/434] sub-20200630/sub-20200630_ses-20200630C_ephys.nwb: 1 issue
+2027-01-01 16:49:56,183 [    INFO] [349/434] sub-20210113/sub-20210113_ses-20210113E_ephys.nwb: 1 issue
+2027-01-01 16:50:03,010 [    INFO] [350/434] sub-20210113/sub-20210113_ses-20210113B_ephys.nwb: 1 issue
+2027-01-01 16:50:11,007 [    INFO] [351/434] sub-20210113/sub-20210113_ses-20210113C_ephys.nwb: 1 issue
+2027-01-01 16:50:17,313 [    INFO] [352/434] sub-20210113/sub-20210113_ses-20210113A_ephys.nwb: 1 issue
+2027-01-01 16:50:21,789 [    INFO] [353/434] sub-20210113/sub-20210113_ses-20210113G_ephys.nwb: 1 issue
+2027-01-01 16:50:35,415 [    INFO] [354/434] sub-20190814/sub-20190814_ses-20190814A_ephys.nwb: 1 issue
+2027-01-01 16:50:37,565 [    INFO] [355/434] sub-20210310/sub-20210310_ses-20210310C_ephys.nwb: 1 issue
+2027-01-01 16:50:37,647 [    INFO] [356/434] sub-20210310/sub-20210310_ses-20210310A1_ephys.nwb: 1 issue
+2027-01-01 16:50:37,659 [    INFO] [357/434] sub-20221227/sub-20221227_ses-20221227D_ephys.nwb: 1 issue
+2027-01-01 16:50:48,666 [    INFO] [358/434] sub-20210113/sub-20210113_ses-20210113F_ephys.nwb: 1 issue
+2027-01-01 16:50:51,929 [    INFO] [359/434] sub-20210113/sub-20210113_ses-20210113D_ephys.nwb: 1 issue
+2027-01-01 16:51:06,062 [    INFO] [360/434] sub-20221227/sub-20221227_ses-20221227A_ephys.nwb: 1 issue
+2027-01-01 16:51:31,434 [    INFO] [361/434] sub-20210113/sub-20210113_ses-20210113H_ephys.nwb: 1 issue
+2027-01-01 16:51:33,827 [    INFO] [362/434] sub-20210426/sub-20210426_ses-20210426A_ephys.nwb: 1 issue
+2027-01-01 16:51:37,162 [    INFO] [363/434] sub-20210426/sub-20210426_ses-20210426B_ephys.nwb: 1 issue
+2027-01-01 16:51:37,177 [    INFO] [364/434] sub-20210426/sub-20210426_ses-20210426E_ephys.nwb: 1 issue
+2027-01-01 16:51:43,595 [    INFO] [365/434] sub-20221227/sub-20221227_ses-20221227E_ephys.nwb: 1 issue
+2027-01-01 16:51:44,746 [    INFO] [366/434] sub-20221227/sub-20221227_ses-20221227G_ephys.nwb: 1 issue
+2027-01-01 16:52:05,082 [    INFO] [367/434] sub-20210426/sub-20210426_ses-20210426D_ephys.nwb: 1 issue
+2027-01-01 16:52:09,281 [    INFO] [368/434] sub-20210426/sub-20210426_ses-20210426C_ephys.nwb: 1 issue
+2027-01-01 16:52:30,250 [    INFO] [369/434] sub-20221227/sub-20221227_ses-20221227C_ephys.nwb: 1 issue
+2027-01-01 16:52:53,624 [    INFO] [370/434] sub-20221227/sub-20221227_ses-20221227B_ephys.nwb: 1 issue
+2027-01-01 16:52:57,639 [    INFO] [371/434] sub-20221227/sub-20221227_ses-20221227F_ephys.nwb: 1 issue
+2027-01-01 16:52:59,725 [    INFO] [372/434] sub-20201124/sub-20201124_ses-20201124B_ephys.nwb: 1 issue
+2027-01-01 16:52:59,953 [    INFO] [373/434] sub-20190331/sub-20190331_ses-20190331B1B2_ephys.nwb: 2 issues
+2027-01-01 16:53:00,121 [    INFO] [374/434] sub-20210426/sub-20210426_ses-20210426F_ephys.nwb: 1 issue
+2027-01-01 16:53:01,894 [    INFO] [375/434] sub-20160804/sub-20160804_ses-20160804C_ephys.nwb: 1 issue
+2027-01-01 16:53:06,744 [    INFO] [376/434] sub-20210512/sub-20210512_ses-20210512A1A2_ephys.nwb: 2 issues
+2027-01-01 16:53:07,434 [    INFO] [377/434] sub-20190331/sub-20190331_ses-20190331D1D2_ephys.nwb: 2 issues
+2027-01-01 16:53:11,771 [    INFO] [378/434] sub-20201124/sub-20201124_ses-20201124C_ephys.nwb: 1 issue
+2027-01-01 16:53:11,804 [    INFO] [379/434] sub-20201124/sub-20201124_ses-20201124A_ephys.nwb: 1 issue
+2027-01-01 16:53:13,921 [    INFO] [380/434] sub-20210407/sub-20210407_ses-20210407C_ephys.nwb: 1 issue
+2027-01-01 16:53:30,822 [    INFO] [381/434] sub-20220331/sub-20220331_ses-20220331B1B2_ephys.nwb: 2 issues
+2027-01-01 16:53:36,802 [    INFO] [382/434] sub-20190331/sub-20190331_ses-20190331A1A2_ephys.nwb: 2 issues
+2027-01-01 16:53:38,596 [    INFO] [383/434] sub-20210407/sub-20210407_ses-20210407A_ephys.nwb: 1 issue
+2027-01-01 16:53:38,939 [    INFO] [384/434] sub-20210407/sub-20210407_ses-20210407B_ephys.nwb: 1 issue
+2027-01-01 16:54:01,960 [    INFO] [385/434] sub-20190331/sub-20190331_ses-20190331C1C2_ephys.nwb: 2 issues
+2027-01-01 16:54:04,024 [    INFO] [386/434] sub-20160606/sub-20160606_ses-20160606D_ephys.nwb: 1 issue
+2027-01-01 16:54:39,397 [    INFO] [387/434] sub-20201221/sub-20201221_ses-20201221A_ephys.nwb: 1 issue
+2027-01-01 16:55:21,863 [    INFO] [388/434] sub-20160804/sub-20160804_ses-20160804B_ephys.nwb: 1 issue
+2027-01-01 16:55:53,993 [    INFO] [389/434] sub-20191106/sub-20191106_ses-20191106A1A2_ephys.nwb: 2 issues
+2027-01-01 16:57:00,348 [    INFO] [390/434] sub-20160804/sub-20160804_ses-20160804A_ephys.nwb: 1 issue
+2027-01-01 16:57:02,681 [    INFO] [391/434] sub-20160606/sub-20160606_ses-20160606A1_ephys.nwb: 1 issue
+2027-01-01 16:57:04,010 [    INFO] [392/434] sub-20200308/sub-20200308_ses-20200308D_ephys.nwb: 1 issue
+2027-01-01 16:57:04,477 [    INFO] [393/434] sub-20200308/sub-20200308_ses-20200308A_ephys.nwb: 1 issue
+2027-01-01 16:57:06,038 [    INFO] [394/434] sub-20200308/sub-20200308_ses-20200308C_ephys.nwb: 1 issue
+2027-01-01 16:57:16,523 [    INFO] [395/434] sub-20200308/sub-20200308_ses-20200308E_ephys.nwb: 1 issue
+2027-01-01 16:57:23,927 [    INFO] [396/434] sub-20200308/sub-20200308_ses-20200308B_ephys.nwb: 1 issue
+2027-01-01 16:59:04,802 [    INFO] [397/434] sub-20160606/sub-20160606_ses-20160606A_ephys.nwb: 1 issue
+2027-01-01 17:00:41,632 [    INFO] [398/434] sub-20160606/sub-20160606_ses-20160606B_ephys.nwb: 1 issue
+2027-01-01 17:00:49,235 [    INFO] [399/434] sub-20160606/sub-20160606_ses-20160606C_ephys.nwb: 1 issue
+2027-01-01 17:00:49,371 [    INFO] [400/434] sub-20160727/ses-20160727C/160727C recording location.gif: OK
+2027-01-01 17:00:49,443 [    INFO] [401/434] sub-20160726/ses-20160726A/160726A recording location.gif: OK
+2027-01-01 17:00:49,511 [    INFO] [402/434] sub-20160726/ses-20160726D/160726D recording location.gif: OK
+2027-01-01 17:00:49,576 [    INFO] [403/434] sub-20160726/ses-20160726E/160726E recording location.gif: OK
+2027-01-01 17:00:49,645 [    INFO] [404/434] sub-20160726/ses-20160726C/160726C recording location.gif: OK
+2027-01-01 17:00:49,714 [    INFO] [405/434] sub-20160726/ses-20160726B/160726B recording location.gif: OK
+2027-01-01 17:00:49,782 [    INFO] [406/434] sub-20160728/ses-20160728B/160728B recording location.gif: OK
+2027-01-01 17:00:49,849 [    INFO] [407/434] sub-20160728/ses-20160728A/160728A recording location.gif: OK
+2027-01-01 17:00:51,210 [    INFO] [408/434] sub-20200308/sub-20200308_ses-20200308F_ephys.nwb: 1 issue
+2027-01-01 17:00:51,275 [    INFO] [409/434] sub-20160725/ses-20160725A/160725A recording location.gif: OK
+2027-01-01 17:00:51,344 [    INFO] [410/434] sub-20160720/ses-20160720D/160720D.gif: OK
+2027-01-01 17:00:51,414 [    INFO] [411/434] sub-20160721/ses-20160721D/160721D recording location.gif: OK
+2027-01-01 17:00:51,480 [    INFO] [412/434] sub-20160721/ses-20160721E/160721E recording location.gif: OK
+2027-01-01 17:00:51,546 [    INFO] [413/434] sub-20160721/ses-20160721B/160721B recording location.gif: OK
+2027-01-01 17:00:51,613 [    INFO] [414/434] sub-20160721/ses-20160721C/160721C recording location.gif: OK
+2027-01-01 17:00:51,680 [    INFO] [415/434] sub-20160721/ses-20160721G/160721G recording location.gif: OK
+2027-01-01 17:00:51,747 [    INFO] [416/434] sub-20160801/ses-20160801A/160801A recording location.gif: OK
+2027-01-01 17:00:51,816 [    INFO] [417/434] sub-20160801/ses-20160801F/160801F recording location.gif: OK
+2027-01-01 17:00:51,882 [    INFO] [418/434] sub-20160801/ses-20160801B/160801B recording location.gif: OK
+2027-01-01 17:00:51,950 [    INFO] [419/434] sub-20160801/ses-20160801D/160801D recording location.gif: OK
+2027-01-01 17:00:52,016 [    INFO] [420/434] sub-20160801/ses-20160801C/160801C recording location.gif: OK
+2027-01-01 17:00:52,082 [    INFO] [421/434] sub-20160801/ses-20160801E/160801E recording location.gif: OK
+2027-01-01 17:00:52,150 [    INFO] [422/434] sub-20160802/ses-20160802B/160802B recording location.gif: OK
+2027-01-01 17:00:52,219 [    INFO] [423/434] sub-20160802/ses-20160802A/160802A recording location.gif: OK
+2027-01-01 17:00:52,286 [    INFO] [424/434] sub-20160802/ses-20160802C/160802C recording location.gif: OK
+2027-01-01 17:00:52,351 [    INFO] [425/434] sub-20160802/ses-20160802D/160802D recording location.gif: OK
+2027-01-01 17:00:52,415 [    INFO] [426/434] sub-20160802/ses-20160802E/160802E recording location.gif: OK
+2027-01-01 17:00:52,482 [    INFO] [427/434] sub-20160731/ses-20160731D/160731D recording location.gif: OK
+2027-01-01 17:00:52,550 [    INFO] [428/434] sub-20160731/ses-20160731E/160731E recording location.gif: OK
+2027-01-01 17:00:52,617 [    INFO] [429/434] sub-20160731/ses-20160731C/160731C recording location.gif: OK
+2027-01-01 17:00:52,684 [    INFO] [430/434] sub-20160731/ses-20160731B/160731B recording location.gif: OK
+2027-01-01 17:00:52,752 [    INFO] [431/434] sub-20210113/images/20210113_slice2_fluorescence.png: OK
+2027-01-01 17:00:52,817 [    INFO] [432/434] sub-20210113/images/20210113_slice4_fluorescence.png: OK
+2027-01-01 17:00:52,882 [    INFO] [433/434] sub-20210113/images/20210113_slice1_fluorescence.png: OK
+2027-01-01 17:00:52,949 [    INFO] [434/434] sub-20210113/images/20210113_slice3_fluorescence.png: OK
+2027-01-01 17:00:54,622 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 885
+By severity:
+  WARNING: 451
+  INFO: 434
+By validator:
+  nwbinspector: 451
+  dandi: 434
+By standard:
+  N/A: 451
+  DANDI-LAYOUT: 434
+2027-01-01 17:00:54,624 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2027.01.01-15.16.27Z-3697.log
+2027-01-01 17:00:55,296 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2027.01.01-17.00.55Z-98746.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
